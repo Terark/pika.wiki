@@ -5,7 +5,7 @@
  - 3 读性能
 
  # 1 前言
-
+我们将 TerarkDB 集成到了 [Pika](https://github.com/Qihoo360/pika) 中。
  # 2 测试方式
  - 测试工具
    - [redis-benchmark](https://redis.io/topics/benchmarks) 测试工具
