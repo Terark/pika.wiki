@@ -19,7 +19,7 @@
    - 并发客户端数：120
 
  - 测试对象
-   - Qihoo 的 [Pika](https://github.com/Qihoo360/pika)
+   - Qihoo360 的 [Pika](https://github.com/Qihoo360/pika)
    - Terark 的 [Pika on TerarkDB](https://github.com/Terark/pika)
 
  - 测试内容
