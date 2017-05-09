@@ -38,8 +38,9 @@
 我们在开始读性能测试之前，首先将所有数据写入数据库，然后执行压缩（compact）操作，最后开始读性能测试。
 
 - 每秒查询率(QPS)性能比较
-<img src="image/Random_Read_QPS.svg" alt="每秒查询率(QPS)性能比较" width="100%" height="100%">
+
+![每秒查询率(QPS)性能比较](https://cdn.rawgit.com/Terark/pika/wiki/image/Random_Read_QPS.svg)
 
 - 99.9分位延迟性能比较
 
-<img src="image/Read_Percentile_Latency_us.svg" alt="每秒查询率(QPS)性能比较" width="100%" height="100%">
+![99.9分位延迟性能比较](image/Read_Percentile_Latency_us.svg)
