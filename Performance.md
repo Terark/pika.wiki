@@ -39,7 +39,7 @@
 
 - 每秒查询率(QPS)性能比较
 
-![每秒查询率(QPS)性能比较](image/Random_Read_QPS.svg)
+![每秒查询率(QPS)性能比较](https://cdn.rawgit.com/Terark/pika/wiki/image/Random_Read_QPS.svg)
 
 - 99.9分位延迟性能比较
 
