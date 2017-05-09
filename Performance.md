@@ -43,4 +43,4 @@
 
 - 99.9分位延迟性能比较
 
-![99.9分位延迟性能比较](image/Read_Percentile_Latency_us.svg)
+![99.9分位延迟性能比较](https://cdn.rawgit.com/wiki/Terark/pika/image/Read_Percentile_Latency_us.svg)
