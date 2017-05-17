@@ -45,17 +45,17 @@
 我们在开始读性能测试之前，首先将所有数据写入数据库，然后执行压缩（compact）操作，最后开始读性能测试。
 
 - 数据库大小比较
-![数据库大小比较](https://cdn.rawgit.com/wiki/Terark/pika/image/1-Data_Storage_Size_GB.svg)
+![数据库大小比较](https://cdn.rawgit.com/wiki/Terark/pika/image/2-Data_Storage_Size_GB.svg)
 
 - 内存占用大小比较
-![内存占用大小比较](https://cdn.rawgit.com/wiki/Terark/pika/image/1-Read_Memory_Size_GB.svg)
+![内存占用大小比较](https://cdn.rawgit.com/wiki/Terark/pika/image/2-Read_Memory_Size_GB.svg)
 
 - 每秒查询率(QPS)性能比较
 
-![每秒查询率(QPS)性能比较](https://cdn.rawgit.com/wiki/Terark/pika/image/1-Random_Read_QPS.svg)
+![每秒查询率(QPS)性能比较](https://cdn.rawgit.com/wiki/Terark/pika/image/2-Random_Read_QPS.svg)
 
 - 99.9分位延迟性能比较
 
-![99.9分位延迟性能比较](https://cdn.rawgit.com/wiki/Terark/pika/image/1-Read_Percentile_Latency_us.svg)
+![99.9分位延迟性能比较](https://cdn.rawgit.com/wiki/Terark/pika/image/2-Read_Percentile_Latency_us.svg)
 
 ## 3.2 数据略大于内存（可用内存 1 GB）
