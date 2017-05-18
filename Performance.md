@@ -7,14 +7,14 @@
    - 3.2 数据略大于内存（可用内存 1 GB）
 
  # 1 前言
-我们将 TerarkDB 集成到了 [Pika](https://github.com/Qihoo360/pika) 中。
+我们将 TerarkDB 集成到了 [Pika](https://github.com/Qihoo360/pika) 中，后续我们会逐步发布性能测试报告。
  # 2 测试方式
  - 测试工具
    - [redis-benchmark](https://redis.io/topics/benchmarks) 测试工具
    - 该工具可以提供随机写入与随机读取测试
 
  - 测试参数（未注明的参数采用默认配置）
-   - 总请求数：5000000
+   - 总请求数：1000000
    - 并发客户端数：80
    - 服务端配置：
      - thread-num: 8
