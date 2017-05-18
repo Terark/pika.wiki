@@ -1,1 +1,2 @@
-Welcome to the pika wiki!
+# Benchmark
+[[Benchmark | Performance]]
