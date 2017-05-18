@@ -1,0 +1,29 @@
+{
+	"figsize": [
+		16,
+		9
+	],
+	"xdata": [
+		"Pika",
+		"Pika-on-TerarkDB"
+	],
+	"xlabel": "",
+	"ylablel": "",
+	"title": "Random Read (QPS) - Memory Unlimited",
+	"ydata": [
+		{
+			"label": "GET",
+			"ydata": [
+				30375,
+				93344
+			]
+		},
+		{
+			"label": "MGET",
+			"ydata": [
+				8396,
+				9179
+			]
+		}
+	]
+}

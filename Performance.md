@@ -41,21 +41,38 @@
 - Ubuntu 16.04.2 LTS
 
 # 3 随机读取性能
-## 3.1 数据远小于内存（可用内存 64 GB）
 我们在开始读性能测试之前，首先将所有数据写入数据库，然后执行压缩（compact）操作，最后开始读性能测试。
 
 - 数据库大小比较
-![数据库大小比较](https://cdn.rawgit.com/wiki/Terark/pika/image/2-Data_Storage_Size_GB.svg)
+![数据库大小比较](https://cdn.rawgit.com/wiki/Terark/pika/image/3-Data_Storage_Size_GB.svg)
+
+- 得益于 TerarkZipTable 的压缩算法，Pika on TerarkDB 的数据库尺寸远小于原版 Pika
+
+## 3.1 数据远小于内存（可用内存 64 GB）
 
 - 内存占用大小比较
-![内存占用大小比较](https://cdn.rawgit.com/wiki/Terark/pika/image/2-Read_Memory_Size_GB.svg)
+![内存占用大小比较](https://cdn.rawgit.com/wiki/Terark/pika/image/3-Read_Memory_Size_GB.svg)
+
+- 由于 TerarkZipTable 在使用内存映射（Memory Map）时没有二次缓存，所以 Pika on TerarkDB 占用的内存更少
 
 - 每秒查询率(QPS)性能比较
 
-![每秒查询率(QPS)性能比较](https://cdn.rawgit.com/wiki/Terark/pika/image/2-Random_Read_QPS.svg)
+![每秒查询率(QPS)性能比较](https://cdn.rawgit.com/wiki/Terark/pika/image/3-Random_Read_QPS_unlimited.svg)
 
 - 99.9分位延迟性能比较
 
-![99.9分位延迟性能比较](https://cdn.rawgit.com/wiki/Terark/pika/image/2-Read_Percentile_Latency_us.svg)
+![99.9分位延迟性能比较](https://cdn.rawgit.com/wiki/Terark/pika/image/3-Read_Percentile_Latency_us_unlimited.svg)
 
-## 3.2 数据略大于内存（可用内存 1 GB）
+- 得益于 TerarkZipTable 采用的可检索压缩技术，使得 Pika on TerarkDB 的随机访问性能得到极大提升
+
+## 3.2 数据远大于内存（可用内存 2 GB）
+
+- 每秒查询率(QPS)性能比较
+
+![每秒查询率(QPS)性能比较](https://cdn.rawgit.com/wiki/Terark/pika/image/3-Random_Read_QPS_limit_2G.svg)
+
+- 99.9分位延迟性能比较
+
+![99.9分位延迟性能比较](https://cdn.rawgit.com/wiki/Terark/pika/image/3-Read_Percentile_Latency_us_limit_2G.svg)
+
+- 由于 Pika on TerarkDB 占用内存小，在内存受限的情况下依然可以表现出大部分性能，而原版 Pika 则极大地受到内存限制，发挥不出性能

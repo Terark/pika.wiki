@@ -1,0 +1,29 @@
+{
+	"xlabel": "",
+	"figsize": [
+		16,
+		9
+	],
+	"ylablel": "",
+	"xdata": [
+		"Pika",
+		"Pika-on-TerarkDB"
+	],
+	"title": "Read Percentile Latency (ms) - Memory Unlimited",
+	"ydata": [
+		{
+			"label": "GET",
+			"ydata": [
+				97,
+				2
+			]
+		},
+		{
+			"label": "MGET",
+			"ydata": [
+				98,
+				5
+			]
+		}
+	]
+}

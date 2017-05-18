@@ -1,0 +1,22 @@
+{
+	"xlabel": "",
+	"figsize": [
+		16,
+		9
+	],
+	"ylablel": "",
+	"xdata": [
+		"Pika",
+		"Pika-on-TerarkDB"
+	],
+	"title": "Read Memory Usage (GB)",
+	"ydata": [
+		{
+			"label": "",
+			"ydata": [
+				6.94,
+				5.94
+			]
+		}
+	]
+}

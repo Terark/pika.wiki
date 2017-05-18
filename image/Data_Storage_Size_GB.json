@@ -1,0 +1,29 @@
+{
+	"figsize": [
+		16,
+		9
+	],
+	"xdata": [
+		"Pika",
+		"Pika-on-TerarkDB"
+	],
+	"xlabel": "",
+	"ylablel": "",
+	"title": "Data Storage Size (GB)",
+	"ydata": [
+		{
+			"label": "Before Compaction",
+			"ydata": [
+				11.0,
+				5.0
+			]
+		},
+		{
+			"label": "After Compaction",
+			"ydata": [
+				6.1,
+				2.5
+			]
+		}
+	]
+}
