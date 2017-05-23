@@ -17,7 +17,7 @@
  - 测试参数（未注明的参数采用默认配置）
    - 总请求数：1000000
    - 并发客户端数：80
-   - 服务端配置：
+   - 数据库配置：
      - thread-num: 8
      - write-buffer-size: 1 GB
      - target-file-size-base: 64 MB
@@ -43,6 +43,7 @@
 
 # 3 随机读取性能
 我们在开始读性能测试之前，首先将所有数据写入数据库，然后执行压缩（compact）操作，最后开始读性能测试。
+- 内存受限情况通过修改 Linux 内核参数直接限制系统可用内存来达到限制总内存开销的目的
 
 - 数据库大小比较
 ![数据库大小比较](https://cdn.rawgit.com/wiki/Terark/pika/image/4-Data_Storage_Size_GB.svg)
