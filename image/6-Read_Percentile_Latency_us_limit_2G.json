@@ -9,20 +9,20 @@
 		"Pika",
 		"Pika-on-TerarkDB"
 	],
-	"title": "Read Percentile Latency (ms) - Memory Limit 1G",
+	"title": "Read Percentile Latency (ms) - Memory Limited to 2G",
 	"ydata": [
 		{
 			"label": "GET",
 			"ydata": [
-				113,
-				48
+				97,
+				2
 			]
 		},
 		{
 			"label": "MGET",
 			"ydata": [
-				117,
-				69
+				98,
+				5
 			]
 		}
 	]
