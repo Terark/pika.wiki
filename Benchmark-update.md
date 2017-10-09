@@ -51,23 +51,23 @@
 ## 3.1 数据远小于内存（可用内存 192 GB）
 
 - 每秒查询率(QPS)性能比较
- - 原生 pika: 324,835
- - Pika on Terark: 407,720
+  - 原生 pika: 324,835
+  - Pika on Terark: 407,720
 
 - 得益于 TerarkZipTable 采用的可检索压缩技术，使得 Pika on TerarkDB 的随机访问性能得到极大提升
 
 ## 3.2 数据大于内存（可用内存 2 GB）
 
 - 每秒查询率(QPS)性能比较
- - 原生 pika: 14,183
- - Pika on Terark: 236,837
+  - 原生 pika: 14,183
+  - Pika on Terark: 236,837
 
 - 由于 Pika on TerarkDB 占用内存小，在内存受限的情况下依然可以表现出大部分性能，而原版 Pika 则极大地受到内存限制，发挥不出性能
 
 ## 3.3 数据远大于内存（可用内存 1 GB）
 
 - 每秒查询率(QPS)性能比较
- - 原生 pika: 8,362
- - Pika on Terark: 68,808
+  - 原生 pika: 8,362
+  - Pika on Terark: 68,808
 
 - 进一步限制内存后 Pika on TerarkDB 也受制于有限的内存资源而发挥不了全部性能。但由于它本身比原版 Pika 需要的内存资源少，因此表现出来的性能依然更加优秀
