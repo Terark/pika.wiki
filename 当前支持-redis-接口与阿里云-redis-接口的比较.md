@@ -6,8 +6,8 @@ keys | 未提供任何支持，或者说相关的接口打散到每一种类型�
 string | bitop, bitpos, getbit, setbit: 与 redis 不同，pika 的 bit 操作范围为2<sup>18</sup><br/>(bitcount, msetnx, psetex) 未支持
 hash | 都支持
 list | (blpop, brpop, brpoplpush) 未支持
-set | srandmember：pika 介绍提示 时间复杂度O( n )，耗时较多
-ordered<br/>set | zscore：目前支持的数据范围是[-10<sup>13</sup>, 10<sup>13</sup>]。<br/>精度支持10<sup>-5</sup>，小于 redis 的数值精度。
+set | srandmember：pika 介绍提示时间复杂度为 O(n)，耗时较多
+ordered<br/>set | zscore：目前支持的数据范围是 [-10<sup>13</sup>, 10<sup>13</sup>]。<br/>精度支持 10<sup>-5</sup>，小于 redis 的数值精度。
 hyperloglog | 都支持
 geo | 都支持
 pub/sub | 未提供任何支持 (publish, pubsub, subscribe, ...)
@@ -18,4 +18,4 @@ scripting |未提供任何支持 (eval, script load, script kill, ...)
 重名问题 | 由于 pika 每个类型独立运作， 所以允许重名。例如在 key abc 在 string 中存在的时候也同样允许在 hash 中存在，一个 key 最多重名 5 次（5 大类型），但在同一接口中是无法重名的。所以建议在使用的时候对于不同类型不要使用完全相同的 key;
 长度问题 | pika kv 的 key value 长度没有限制，其他数据结构 hash zset set list 的 key 长度限制 255， value 没有限制。
 分库问题 | pika 不支持 redis 的多个库功能（db0，db1，db2），对于 pika 只有一个库，也就是 db0，select 命令在 pika 中可以执行，但实际上没有任何效果。
-数据展示 | pika 对于 keyspace 的展示选择了分类型展示而非 redis 的分库展示（因为 pika 没有分库概念），pika 对于 keyspace 的统计是被动的，需要手动触发并不会立即输出，<br/>命令为：info keyspace [ 0|1 ]，默认为0不触发，pika 的 keyspace 统计是精确的。
+数据展示 | pika 对于 keyspace 的展示选择了分类型展示而非 redis 的分库展示（因为 pika 没有分库概念），pika 对于 keyspace 的统计是被动的，需要手动触发并不会立即输出，<br/>命令为：info keyspace [ `0|1` ]，默认为0不触发，pika 的 keyspace 统计是精确的。
