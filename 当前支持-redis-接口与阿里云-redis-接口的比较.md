@@ -1,5 +1,5 @@
 
-以下列出的是[阿里云 redis](https://help.aliyun.com/document_detail/26356.html?spm=5176.doc35371.6.562.phmkoG) 支持但 [pika](https://github.com/Qihoo360/pika/wiki/pika-%E6%94%AF%E6%8C%81%E7%9A%84redis%E6%8E%A5%E5%8F%A3%E5%8F%8A%E5%85%BC%E5%AE%B9%E6%83%85%E5%86%B5) 尚未支持的接口
+以下列出的是[阿里云 redis](https://help.aliyun.com/document_detail/26356.html?spm=5176.doc35371.6.562.phmkoG) 支持但 [pika](https://github.com/Qihoo360/pika/wiki/pika-%E6%94%AF%E6%8C%81%E7%9A%84redis%E6%8E%A5%E5%8F%A3%E5%8F%8A%E5%85%BC%E5%AE%B9%E6%83%85%E5%86%B5) 尚未支持的接口。数量大约为50个左右。
 
 ### keys
 
