@@ -57,7 +57,7 @@ zscore：目前支持的数据范围是[-10^13, 10^13]。精度支持10e-5(小�
 
 ### scripting
 
-未提供任何支持 (eval, scriptload, scriptkill)
+未提供任何支持 (eval, script load, script kill, ...)
 
 ### 拷贝自 pika 的重要说明
 
