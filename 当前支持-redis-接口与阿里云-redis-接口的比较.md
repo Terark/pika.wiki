@@ -3,7 +3,7 @@
 
 ### keys
 
-未提供任何支持
+未提供任何支持，或者说相关的接口打散到每一种类型下单独实现了
 (del, dump, exists, expire, move, persist, scan, sort, ttl, ...)
 
 
