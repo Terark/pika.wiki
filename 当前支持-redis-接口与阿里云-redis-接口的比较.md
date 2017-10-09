@@ -30,30 +30,31 @@ srandmember：pika 介绍提示 时间复杂度O( n )，耗时较多
 
 zscore：目前支持的数据范围是[-10^13, 10^13]。精度支持10e-5(小数点后5位)，小于Redis的数据范围；
 
-### HyperLogLog
+### hyperloglog
 
 都支持
 
-### Geo
+### geo
 
 都支持
 
-### Pub/Sub
+### pub/sub
 
 未提供任何支持 (publish, pubsub, subscribe, ...)
 
-### Transaction
+### transaction
 
 未提供任何支持 (exec, multi, watch, ...)
 
-### Connection
+### connection
 
 (auth, echo, select) 未支持
 
 ### server
 
-未提供任何支持 (flushall, flushdb, dbsize, keys, ...)
+除 config 外，未提供任何支持 (flushall, flushdb, dbsize, keys, ...)
 
-### Scripting
+
+### scripting
 
 未提供任何支持 (eval, scriptload, scriptkill)
