@@ -6,12 +6,9 @@
 |-----:|-------------|
 keys | 未提供任何支持，或者说相关的接口打散到每一种类型下单独实现了<br/> (del, dump, exists, expire, move, persist, scan, sort, ttl, ...)
 string | bitop, bitpos, getbit, setbit: 与 redis 不同，pika 的 bit 操作范围为2<sup>18</sup><br/>(bitcount, msetnx, psetex) 未支持
-hash | 都支持
 list | (blpop, brpop, brpoplpush) 未支持
 set | srandmember：pika 介绍提示时间复杂度为 O(n)，耗时较多
 ordered<br/>set | zscore：目前支持的数据范围是 [-10<sup>13</sup>, 10<sup>13</sup>]。<br/>精度支持 10<sup>-5</sup>，小于 redis 的数值精度。
-hyperloglog | 都支持
-geo | 都支持
 pub/sub | 未提供任何支持 (publish, pubsub, subscribe, ...)
 transaction | 未提供任何支持 (exec, multi, watch, ...)
 connection | (auth, echo, select) 未支持
