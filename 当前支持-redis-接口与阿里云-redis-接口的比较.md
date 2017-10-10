@@ -4,7 +4,7 @@
 
 | 操作 | 描述 |
 |-----:|-------------|
-keys | 未提供任何支持，或者说相关的接口打散到每一种类型下单独实现了<br/> (del, dump, exists, expire, move, persist, scan, sort, ttl, ...)
+keys | (dump, move, randomkey, rename, renamenx, restore, sort, object) 未提供支持; <br/>pexpire, pexpireat: 无法精确到毫秒，底层会自动截断按秒级别进行处理; <br/>scan: 会顺序迭代当前 db 的快照，由于 pika 允许重名五次，所以 scan 有优先输出顺序，依次为：string -> hash -> list -> sortedset -> set; <br/>type: 由于 pika 允许重名五次，所以 type 有优先输出顺序，依次为：string -> hash -> list -> sortedset -> set，如果这个 key 在 string 中存在，那么只输出 string，如果不存在，那么则输出 hash 的，依次类推。
 string | bitop, bitpos, getbit, setbit: 与 redis 不同，pika 的 bit 操作范围为2<sup>18</sup><br/>(bitcount, msetnx, psetex) 未支持
 list | (blpop, brpop, brpoplpush) 未支持
 set | srandmember：pika 介绍提示时间复杂度为 O(n)，耗时较多
