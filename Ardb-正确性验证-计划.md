@@ -18,6 +18,6 @@
 | task dispatch | N days | TBD |  |
 | command parse | N days | TBD |  |
 | others | N days | TBD | |
-| cluster | WNS(won't support) | 暂时不确定用户是否需要该功能 |
-| master/slave | WNS | 暂时不确定用户是否需要该功能 |
+| cluster | | WNS(won't support) | 暂时不确定用户是否需要该功能 |
+| master/slave | | WNS | 暂时不确定用户是否需要该功能 |
 | 稳定性 | 年后继续 | TBD | |
