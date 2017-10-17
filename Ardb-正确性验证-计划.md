@@ -20,4 +20,5 @@
 | others | N days | TBD | |
 | cluster | | WNS(won't support) | 暂时不确定用户是否需要该功能 |
 | master/slave | | WNS | 暂时不确定用户是否需要该功能 |
+| 各接口返回值 | N days | TBD | |
 | 稳定性 | 年后继续 | TBD | |
