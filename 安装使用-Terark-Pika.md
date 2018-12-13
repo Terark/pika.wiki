@@ -32,13 +32,15 @@
     ```
         export TERARKDB_PATH=/home/someone/terark-zip-rocksdb-Linux-x86_64-g++-4.8-bmi2-1 
         export ROCKSDB_PATH=/home/someone/rocksdb
-        make 360=1 USE_DYNAMIC_TERARKDB=1
+        export USE_DYNAMIC_TERARKDB=1 #可以不指定，默认即动态连接
+        make 360=1
     ```
     使用静态连接（r0.99.1 中无静态库，暂不支持静态连接） :
     ```
         export TERARKDB_PATH=/home/someone/terark-zip-rocksdb-Linux-x86_64-g++-4.8-bmi2-1 
         export ROCKSDB_PATH=/home/someone/rocksdb
-        make 360=1 
+        export USE_DYNAMIC_TERARKDB=0 #强制静态连接 terark
+        make 360=1
     ```
 
     在编译时可以选择不定义 TERARKDB_PATH ，这样需要在启动 Pika 时使用 LD_PRELOAD。在这种情况下，如果已有的 pika 也是用 rocksdb 5.17(与 terark r0.99.1 相同) 编译并使用了动态连接，那么，已有的这个 pika 就不用重新编译，只需要在启动时使用 LD_PRELOAD 预加载 terark-zip-rocksdb 就可以了。
