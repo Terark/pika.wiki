@@ -25,7 +25,7 @@
 
 5.  将 Terark RocksDB 连接至 Pika : 
     
-    在 Pika 文件夹下执行 make 时加入参数 TERARKDB_PATH 和 ROCKSDB_PATH，用以指示步骤 1 和 2 中下载的文件夹的路径。TerarkDB 默认使用静态连接, 若希望使用动态连接则需要显示的加入参数 USE_DYNAMIC_TERARKDB=1
+    在 Pika 文件夹下执行 make 时加入参数 TERARKDB_PATH 和 ROCKSDB_PATH，用以指示步骤 1 和 2 中下载的文件夹的路径。TerarkDB 默认使用静态连接, 若希望使用动态连接则需要显式指定参数 USE_DYNAMIC_TERARKDB=0
     例如 :
 
     使用动态连接 :
