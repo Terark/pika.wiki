@@ -45,7 +45,13 @@
 
 6.  export 如下变量（详见：[TerarkDB 快速开始](https://github.com/Terark/terarkdb/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)）：
     ```
-        #只有这个变量配置是必须的，其它都是可选的
+        #如果编译时动态连接了 terark-zip-rocksdb，加上这一行：
+        export LD_LIBRARY_PATH=/path/to/terark-zip-rocksdb
+
+        #如果编译时未连接 terark-zip-rocksdb，加上这一行：
+        export LD_PRELOAD=libterark-zip-rocksdb-r.so
+
+        #要使用 TerarkDB，只有这个变量配置是必须的，其它都是可选的
         export TerarkZipTable_localTempDir=/terark-temp
 
         #众多可选配置，如果不设置，默认值也可以工作良好
@@ -66,12 +72,6 @@
         export TerarkZipTable_cacheCapacityBytes=0
         export Terark_enableChecksumVerify=0
         export TerarkUseDivSufSort=0
-
-        #如果编译时动态连接了 terark-zip-rocksdb，加上这一行：
-        export LD_LIBRARY_PATH=/path/to/terark-zip-rocksdb
-
-        #如果编译时未连接 terark-zip-rocksdb，加上这一行：
-        export LD_PRELOAD=libterark-zip-rocksdb-r.so
     ```
     然后启动 Pika :
     ```
