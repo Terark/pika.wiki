@@ -13,3 +13,7 @@
 # 工作计划
 
 [[Ardb 正确性验证 | Ardb 正确性验证 计划]]
+
+# 安装使用
+
+[[安装使用 Terark Pika|安装使用 Terark Pika]]
