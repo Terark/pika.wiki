@@ -1,5 +1,3 @@
-安装 Terark Pika
-
 1.  下载并解压 TerarkDB 核心库 :
     可在 http://terark.com/zh/engines/terarkdb 找到合适的版本，如
     ```
