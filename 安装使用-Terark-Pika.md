@@ -48,6 +48,7 @@
         #只有这个变量配置是必须的，其它都是可选的
         export TerarkZipTable_localTempDir=/terark-temp
 
+        #众多可选配置，如果不设置，默认值也可以工作良好
         export TerarkZipTable_keyPrefixLen=0
         export TerarkZipTable_oldOffsetOf=0
         export TerarkZipTable_enable_partial_remove=1
