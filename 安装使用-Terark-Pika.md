@@ -42,7 +42,7 @@
         make 360=1
     ```
 
-    在编译时可以选择不定义 TERARKDB_PATH ，这样需要在启动 Pika 时使用 LD_PRELOAD。在这种情况下，如果已有的 pika 也是用 rocksdb 5.17(与 terark r0.99.1 相同) 编译并使用了动态连接，那么，已有的这个 pika 就不用重新编译，只需要在启动时使用 LD_PRELOAD 预加载 terark-zip-rocksdb 就可以了。
+　　在编译时可以选择不定义 TERARKDB_PATH ，这样需要在启动 Pika 时需要使用 LD_PRELOAD。在这种情况下，如果已有的 pika 也是用 rocksdb 5.17(与 terark r0.99.1 相同) 编译并使用了动态连接，那么，已有的这个 pika 就不用重新编译，只需要在启动时使用 LD_PRELOAD 预加载 terark-zip-rocksdb 就可以了。
 
 6.  export 如下变量（详见：[TerarkDB 快速开始](https://github.com/Terark/terarkdb/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)）：
     ```
