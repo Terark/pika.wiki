@@ -4,7 +4,7 @@
     wget http://terark-downloads.oss-cn-qingdao.aliyuncs.com/terarkdb/r0.99.1/terark-zip-rocksdb-Linux-x86_64-g%2B%2B-4.8-bmi2-1.tgz
     tar -zxvf terark-zip-rocksdb-Linux-x86_64-g++-4.8-bmi2-1.tgz
     ```
-    0.99.1 已包含 RocksDB 的动态库（rocksdb 5.17），从而以下步骤 2 ~ 4 可以略过，直接使用这个 tar 包中的 librocksdb 。
+    r0.99.1 已包含 RocksDB 的动态库（rocksdb 5.17），从而以下步骤 2 ~ 4 可以略过，直接使用这个 tar 包中的 librocksdb 。
 
 2.  下载 Terark RocksDB:
     ```
