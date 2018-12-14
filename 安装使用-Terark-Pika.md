@@ -1,5 +1,6 @@
 1.  下载并解压 TerarkDB 核心库 :
-    可在 http://terark.com/zh/engines/terarkdb 找到合适的版本，如
+
+    可在 http://terark.com/zh/engines/terarkdb 找到合适的版本，例如：
     ```
     wget http://terark-downloads.oss-cn-qingdao.aliyuncs.com/terarkdb/r0.99.1/terark-zip-rocksdb-Linux-x86_64-g%2B%2B-4.8-bmi2-1.tgz
     tar -zxvf terark-zip-rocksdb-Linux-x86_64-g++-4.8-bmi2-1.tgz
