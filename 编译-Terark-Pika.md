@@ -20,7 +20,9 @@
 
 4.  编译 Terark RocksDB :
     ```
-    TERARK_ZIP_ROCKSDB_HOME=/path/to/terark-zip-rocksdb make static_lib -j16
+    export TERARK_ZIP_ROCKSDB_HOME=/path/to/terark-zip-rocksdb
+    make shared_lib -j16
+    #make static_lib -j16 #按需编译
     ```
     `TERARK_ZIP_ROCKSDB_HOME` 即步骤 3 中下载的文件路径。
 
