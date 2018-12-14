@@ -31,14 +31,14 @@
     ```
         export TERARKDB_PATH=/home/someone/terark-zip-rocksdb-Linux-x86_64-g++-4.8-bmi2-1 
         export ROCKSDB_PATH=/home/someone/rocksdb
-        export USE_DYNAMIC_TERARKDB=1 #可以不指定，默认即动态连接
+        export USE_STATIC_TERARKDB=0 #可以不指定，默认即动态连接
         make 360=1
     ```
     静态连接 Terark（r0.99.1 中无静态库，暂不支持静态连接） :
     ```
         export TERARKDB_PATH=/home/someone/terark-zip-rocksdb-Linux-x86_64-g++-4.8-bmi2-1 
         export ROCKSDB_PATH=/home/someone/rocksdb
-        export USE_DYNAMIC_TERARKDB=0 #强制静态连接 terark
+        export USE_STATIC_TERARKDB=1 #强制静态连接 terark
         make 360=1
     ```
 
